@@ -13,7 +13,6 @@ class Weapon {
     if (!Number.isFinite(damage) || damage <= 0 || this.durability === Infinity) return;
     this.durability = Math.max(0, this.durability - damage);
   }
-
   getDamage() {
     if (this.isBroken()) return 0;
     return this.durability >= this.initDurability * 0.3 ? this.attack : this.attack / 2;
